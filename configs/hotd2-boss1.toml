@@ -1,0 +1,16 @@
+[game]
+id = "hotd2_boss1"
+title = "The House of the Dead 2 overlay boss 1"
+region = "USA"
+product = "MK-51002"
+
+[binary]
+path = "boss-1.bin"
+load_address = 0x0C4AC0C0
+link_address = 0x0C4AC0C0
+entry = 0x0C4AC0C0
+
+[functions]
+extra = []
+pointers = true
+sweep = true

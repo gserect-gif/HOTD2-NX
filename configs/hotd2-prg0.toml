@@ -1,0 +1,16 @@
+[game]
+id = "hotd2_prg0"
+title = "The House of the Dead 2 program overlay"
+region = "USA"
+product = "MK-51002"
+
+[binary]
+path = "prg-0.bin"
+load_address = 0x0C42E180
+link_address = 0x0C42E180
+entry = 0x0C42E180
+
+[functions]
+extra = [0x0C42E194, 0x0C42E25C, 0x0C42E2E4, 0x0C42E2F2, 0x0C42E31A, 0x0C42E3B0, 0x0C42E3D0, 0x0C42E9DC, 0x0C42EA60, 0x0C42EC4E, 0x0C42F360, 0x0C42F3D2, 0x0C46265C, 0x0C4626BC, 0x0C4630C6, 0x0C48CD1C, 0x0C48D4BC, 0x0C48D6B0]
+pointers = true
+sweep = true

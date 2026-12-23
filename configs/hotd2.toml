@@ -1,0 +1,41 @@
+[game]
+id = "hotd2"
+title = "The House of the Dead 2"
+region = "USA"
+product = "MK-51002"
+
+[disc]
+image = "game/House of the Dead 2, The (USA).gdi"
+sha1_1st_read = "f7854d6dfda2cea74de90bee49dbf2dde7b89a37"
+
+[binary]
+path = "1ST_READ.BIN"
+load_address = 0x8C010000
+link_address = 0x0C010000
+entry = 0x8C010000
+
+[functions]
+extra = [0x0C0405D6, 0x0C040FB6]
+pointers = true
+sweep = true
+
+[[relocations]]
+source = 0x0C0CDA8C
+size = 0x30
+dest = 0x8C000600
+no_fold = true
+overlay = true
+
+[[relocations]]
+source = 0x0C0CDA58
+size = 0x30
+dest = 0x8C000100
+no_fold = true
+overlay = true
+
+[[relocations]]
+source = 0x0C0CDA58
+size = 0x30
+dest = 0x8C000400
+no_fold = true
+overlay = true
